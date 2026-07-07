@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Photo Gallery</title>
+
+    <link rel="stylesheet" href="css/gallery.css">
+    <script src="js/gallery.js"></script>
+</head>
+
+<body onload="addTabFocus()">
+
+    <h1>Nature Landscape Gallery</h1>
+
+    <div id="image">
+        Hover over an image below to display here.
+    </div>
+
+    <img class="preview"
+        src="images/ocean.jpg"
+        alt="Crystal-clear ocean."
+        onmouseover="upDate(this)"
+        onmouseout="unDo()"
+        onfocus="upDate(this)"
+        onblur="unDo()">
+
+    <img class="preview"
+        src="images/grassland.jpg"
+        alt="A vast green grassland."
+        onmouseover="upDate(this)"
+        onmouseout="unDo()"
+        onfocus="upDate(this)"
+        onblur="unDo()">
+
+    <img class="preview"
+        src="images/desert.jpg"
+        alt="Golden desert sand dunes glowing."
+        onmouseover="upDate(this)"
+        onmouseout="unDo()"
+        onfocus="upDate(this)"
+        onblur="unDo()">
+
+    <img class="preview"
+        src="images/snow.jpg"
+        alt="A peaceful snowy landscape with tall pine trees."
+        onmouseover="upDate(this)"
+        onmouseout="unDo()"
+        onfocus="upDate(this)"
+        onblur="unDo()">
+
+    <img class="preview"
+        src="images/mountain.jpg"
+        alt="Majestic mountain peaks."
+        onmouseover="upDate(this)"
+        onmouseout="unDo()"
+        onfocus="upDate(this)"
+        onblur="unDo()">
+
+    <img class="preview"
+        src="images/waterfall.jpg"
+        alt="A beautiful waterfalls."
+        onmouseover="upDate(this)"
+        onmouseout="unDo()"
+        onfocus="upDate(this)"
+        onblur="unDo()">
+
+</body>
+
+</html>

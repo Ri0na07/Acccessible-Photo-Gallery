@@ -1,0 +1,43 @@
+body{
+    margin:2%;
+    border:1px solid black;
+    background:#d9eef7;
+    font-family:Arial, Helvetica, sans-serif;
+    text-align:center;
+}
+
+h1{
+    color:#003366;
+}
+
+#image{
+    line-height:650px;
+    width:575px;
+    height:650px;
+    border:5px solid #003366;
+    margin:20px auto;
+    background-color:#5b8bd0;
+    background-image:url('');
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:cover;
+    color:white;
+    font-size:150%;
+    font-weight:bold;
+}
+
+.preview{
+    width:15%;
+    margin:10px;
+    border:5px solid #003366;
+    cursor:pointer;
+}
+
+.preview:focus{
+    border:5px solid gold;
+    outline:none;
+}
+
+img{
+    width:95%;
+}
